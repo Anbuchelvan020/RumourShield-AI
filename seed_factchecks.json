@@ -1,0 +1,25 @@
+[
+  {
+    "title": "500 rupee notes will be banned tomorrow",
+    "verdict": "false",
+    "summary": "No such announcement has been made by the RBI. Demo seed: replace with a real PIB Fact Check entry.",
+    "evidence": [{"source": "RBI / PIB Fact Check (demo seed)", "title": "No plan to withdraw 500 rupee notes", "url": "https://factcheck.pib.gov.in", "rating": "False"}],
+    "variants": [
+      {"language": "English", "text": "Tomorrow morning 500 rupee notes will be banned by the government. Exchange all your notes today!"},
+      {"language": "Tamil", "text": "நாளை முதல் 500 ரூபாய் நோட்டு செல்லாது! எல்லோருக்கும் ஷேர் பண்ணுங்க"},
+      {"language": "Tanglish", "text": "Naalai 500 rupee note ban pannitaanga, ellarukkum forward pannunga da"},
+      {"language": "Hindi", "text": "कल से 500 रुपये के नोट बंद हो जाएंगे, सबको शेयर करें"}
+    ]
+  },
+  {
+    "title": "Heavy rain alert and school closure in Chennai",
+    "verdict": "verified",
+    "summary": "A heavy rain alert has been issued. Confirm school closures with the district collector before acting. Demo seed.",
+    "evidence": [{"source": "IMD regional bulletin (demo seed)", "title": "Heavy rainfall warning", "url": "https://mausam.imd.gov.in", "rating": "Verified"}],
+    "variants": [
+      {"language": "English", "text": "Heavy rain alert in Chennai tomorrow, all schools closed as per IMD"},
+      {"language": "Tamil", "text": "சென்னையில் நாளை கனமழை எச்சரிக்கை, அனைத்து பள்ளிகளுக்கும் விடுமுறை"},
+      {"language": "Tanglish", "text": "Chennai la naalai heavy rain alert, school ku leave da"}
+    ]
+  }
+]

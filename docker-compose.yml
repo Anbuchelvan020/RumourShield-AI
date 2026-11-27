@@ -1,0 +1,25 @@
+services:
+  db:
+    image: postgres:16-alpine
+    environment:
+      POSTGRES_USER: rumour
+      POSTGRES_PASSWORD: rumour
+      POSTGRES_DB: rumourshield
+    volumes: [pgdata:/var/lib/postgresql/data]
+  backend:
+    build:
+      context: ./backend
+      args:
+        INSTALL_AI: "false"   # set to "true" for OCR, image hashing and multilingual embeddings
+    env_file: [.env]
+    environment:
+      DATABASE_URL: postgresql+psycopg2://rumour:rumour@db:5432/rumourshield
+      CORS_ORIGINS: http://localhost:8080
+    depends_on: [db]
+    ports: ["8000:8000"]
+  frontend:
+    build: ./frontend
+    depends_on: [backend]
+    ports: ["8080:80"]
+volumes:
+  pgdata:
